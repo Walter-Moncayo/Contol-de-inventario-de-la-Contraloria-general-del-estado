@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.883Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 109,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 109,
+      "producto_id": 140,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 1,
+      "precio_unitario": 0,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "004",
+      "producto_nombre": "CINTA RESINA ZEBRA GK420T 05095G906407 (CONTROL ADMINISTRATIVO)",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

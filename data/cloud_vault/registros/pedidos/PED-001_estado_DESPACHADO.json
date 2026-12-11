@@ -1,0 +1,49 @@
+{
+  "archivedAt": "2026-12-11T18:03:43-05:00",
+  "entidadTipo": "PEDIDO",
+  "entidadId": 1,
+  "data": {
+    "pedido": {
+      "id": 1,
+      "numero_pedido": "PED-001",
+      "usuario_id": 1,
+      "direccion_provincial": "DIRECCIÓN PROVINCIAL DE LOS RÍOS",
+      "requirente": "HEREDEROWALTER095 (herederowalter095)",
+      "solicitud_numero": "001-DPLR-2026",
+      "fecha_solicitud": "2026-08-11",
+      "observacion": "",
+      "archivo_nombre": "",
+      "archivo_ruta": "",
+      "archivo_mime": "",
+      "estado": "DESPACHADO",
+      "motivo_rechazo": "",
+      "numero_egreso": "021",
+      "atendido_por": null,
+      "atendido_en": "2026-12-11 14:57:18",
+      "creado_en": "2026-12-11 14:56:43",
+      "pdf_firmado_ruta": "0275921d-5f17-405b-8481-e90a176307d2_dual_signed.pdf",
+      "pdf_recibi_ruta": "7c33d514-5ba4-4766-81e4-87647c2a2523_signed.pdf",
+      "pdf_firmado_nombre": "SOLICITUD_PED-001_FIRMADA_COMPLETA.pdf",
+      "pdf_sha256": "22aabd6bada12d3b5f03b83145c3d83798cb4fc1472a2b620db6c0a7fb3082a0",
+      "firma_titular": "EDISON FABIAN CHANGO YANCHAPANTA",
+      "firma_emisor": "Certificado Digital Autorizado",
+      "firma_serie": "65E9042F",
+      "firma_valida_hasta": "2028-10-07T21:13:09.000Z",
+      "firmado_en": "2026-12-11T14:56:42.556Z",
+      "firma_entrega_titular": "EDISON FABIAN CHANGO YANCHAPANTA",
+      "firma_entrega_emisor": "Certificado Digital Autorizado",
+      "firma_entrega_serie": "65E9042F",
+      "firma_entrega_valida_hasta": "2028-10-07T21:13:09.000Z",
+      "firma_entrega_en": "2026-12-11T14:57:09.897Z",
+      "request_nonce": "8f68d71a-7514-4e65-9eb2-77e2b5b4acd5"
+    },
+    "items": [
+      {
+        "id": 1,
+        "pedido_id": 1,
+        "producto_id": 60,
+        "cantidad": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.880Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 98,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 98,
+      "producto_id": 124,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 25,
+      "precio_unitario": 3.082,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "2804",
+      "producto_nombre": "PAPEL HIGIENICO x 250 m",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

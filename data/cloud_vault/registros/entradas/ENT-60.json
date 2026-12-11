@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.872Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 60,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 60,
+      "producto_id": 76,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 122,
+      "precio_unitario": 0,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "7362732",
+      "producto_nombre": "ORDENADORES DE VINCHA CERPETE",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

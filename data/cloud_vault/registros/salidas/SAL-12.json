@@ -1,0 +1,31 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.886Z",
+  "entidadTipo": "SALIDA",
+  "entidadId": 12,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_EGRESO",
+    "numero_egreso": "",
+    "salida": {
+      "id": 12,
+      "producto_id": 60,
+      "usuario_id": null,
+      "cantidad": 2,
+      "motivo": "Egreso de bodega (Octubre 2026)",
+      "destino": "Dirección Provincial de Los Ríos",
+      "fecha_salida": "2026-10-31",
+      "observacion": "Comprobantes: (#003/2)",
+      "creado_en": "2026-12-07 13:16:56",
+      "numero_egreso": "",
+      "direccion_provincial": "DIRECCIÓN PROVINCIAL DE LOS RÍOS",
+      "requirente": "",
+      "recibe_nombre": "",
+      "solicitud_numero": "",
+      "fecha_solicitud": "",
+      "entrega_nombre": "",
+      "producto_codigo": "5161",
+      "producto_nombre": "TINTA PARA ALMOHADILLA",
+      "producto_descripcion": "Unidad: UNIDAD · Cta. Mayor: 1310104 · (#003/2)",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-11T18:03:43-05:00",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 1,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 1,
+      "producto_id": 60,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 1000,
+      "precio_unitario": 0.6,
+      "fecha_entrada": "2026-01-11",
+      "observacion": "",
+      "creado_en": "2026-12-11 14:54:39",
+      "producto_codigo": "022",
+      "producto_nombre": "JABON DE TOCADOR LIQUIDO x 1 gal(CONTROL ADMINISTRATIVO)",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

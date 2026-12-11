@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.881Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 100,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 100,
+      "producto_id": 126,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 2,
+      "precio_unitario": 5.25,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "2806",
+      "producto_nombre": "SHAMPOO PARA LIMPIEZA DE VEHICULOS x 1 GALON",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

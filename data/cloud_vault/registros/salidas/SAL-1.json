@@ -1,0 +1,31 @@
+{
+  "archivedAt": "2026-12-11T18:03:43-05:00",
+  "entidadTipo": "SALIDA",
+  "entidadId": 1,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_EGRESO",
+    "numero_egreso": "020",
+    "salida": {
+      "id": 1,
+      "producto_id": 1,
+      "usuario_id": null,
+      "cantidad": 1,
+      "motivo": "Egreso de bodega",
+      "destino": "Fabian Chango",
+      "fecha_salida": "2026-12-03",
+      "observacion": "",
+      "creado_en": "2026-12-03 21:47:43",
+      "numero_egreso": "020",
+      "direccion_provincial": "DIRECCIÓN PROVINCIAL DE LOS RÍOS",
+      "requirente": "Fabian Chango",
+      "recibe_nombre": "Fabian Chango",
+      "solicitud_numero": "020-dpln",
+      "fecha_solicitud": "2026-12-03",
+      "entrega_nombre": "WA21",
+      "producto_codigo": "5105",
+      "producto_nombre": "ALMOHADILLA PARA SELLO",
+      "producto_descripcion": "Unidad: UNIDAD · Cta. Mayor: 1310104",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

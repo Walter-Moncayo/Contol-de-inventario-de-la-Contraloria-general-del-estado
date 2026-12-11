@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.870Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 53,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 53,
+      "producto_id": 66,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 2,
+      "precio_unitario": 4.47,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "5167",
+      "producto_nombre": "GRAPADORA NORMAL METALICA GRANDE GENMES",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

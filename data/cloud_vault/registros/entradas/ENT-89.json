@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.878Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 89,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 89,
+      "producto_id": 106,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 6,
+      "precio_unitario": 127.6,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "8175899-6",
+      "producto_nombre": "HP CM2320NF MFP / LASERJET CP2025TONER HP (304A CC533A MAGENTA)",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

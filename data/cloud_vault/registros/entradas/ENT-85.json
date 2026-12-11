@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.877Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 85,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 85,
+      "producto_id": 102,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 1,
+      "precio_unitario": 89.936,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "8175899-2",
+      "producto_nombre": "HP LASERJET 2420dn TONER 12A Q6512A NEGRO",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

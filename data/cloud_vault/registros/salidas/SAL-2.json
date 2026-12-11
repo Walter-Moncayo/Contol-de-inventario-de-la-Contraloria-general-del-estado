@@ -1,0 +1,31 @@
+{
+  "archivedAt": "2026-12-11T18:03:43-05:00",
+  "entidadTipo": "SALIDA",
+  "entidadId": 2,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_EGRESO",
+    "numero_egreso": "021",
+    "salida": {
+      "id": 2,
+      "producto_id": 60,
+      "usuario_id": null,
+      "cantidad": 1000,
+      "motivo": "Despacho de pedido",
+      "destino": "HEREDEROWALTER095 (herederowalter095)",
+      "fecha_salida": "2026-12-11",
+      "observacion": "PED-001",
+      "creado_en": "2026-12-11 14:57:18",
+      "numero_egreso": "021",
+      "direccion_provincial": "DIRECCIÓN PROVINCIAL DE LOS RÍOS",
+      "requirente": "HEREDEROWALTER095 (herederowalter095)",
+      "recibe_nombre": "HEREDEROWALTER095",
+      "solicitud_numero": "001-DPLR-2026",
+      "fecha_solicitud": "2026-08-11",
+      "entrega_nombre": "HEREDEROWALTER095",
+      "producto_codigo": "022",
+      "producto_nombre": "JABON DE TOCADOR LIQUIDO x 1 gal(CONTROL ADMINISTRATIVO)",
+      "producto_descripcion": "Unidad: GALON · Cta. Mayor: 1310105",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

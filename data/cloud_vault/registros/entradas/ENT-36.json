@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.866Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 36,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 36,
+      "producto_id": 46,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 1,
+      "precio_unitario": 4.88,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "5149",
+      "producto_nombre": "PERFORADORA KW-TRIO",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

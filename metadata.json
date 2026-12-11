@@ -1,0 +1,8 @@
+{
+  "name": "Remix  Sistema de Gestión de Inventarios Contraloria General del estado",
+  "description": "Sistema profesional de gestión de inventarios con control de existencias, entradas, salidas, proveedores, usuarios por roles y reportes en PDF y Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.868Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 46,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 46,
+      "producto_id": 57,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 36,
+      "precio_unitario": 0.05,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "5158",
+      "producto_nombre": "SOBRE NARANJA PEQUEÑO MANILA F4 24X34 CM",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}

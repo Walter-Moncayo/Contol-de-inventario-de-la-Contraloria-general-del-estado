@@ -1,0 +1,23 @@
+{
+  "archivedAt": "2026-12-07T13:49:27.864Z",
+  "entidadTipo": "ENTRADA",
+  "entidadId": 29,
+  "data": {
+    "accion": "REGISTRO_INMUTABLE_INGRESO",
+    "entrada": {
+      "id": 29,
+      "producto_id": 37,
+      "proveedor_id": 1,
+      "usuario_id": null,
+      "cantidad": 16,
+      "precio_unitario": 0.24,
+      "fecha_entrada": "2026-09-30",
+      "observacion": "Saldo inicial al 30 de septiembre de 2026 (Respaldo Los Ríos)",
+      "creado_en": "2026-12-07 13:16:56",
+      "producto_codigo": "5140",
+      "producto_nombre": "MARCADOR DE TINTA INDELEBLE PUNTA GRUESA COLOR ROJO",
+      "proveedor_nombre": "Delegación Provincial de Los Ríos — Bodega Central",
+      "usuario_nombre": "Sistema"
+    }
+  }
+}
